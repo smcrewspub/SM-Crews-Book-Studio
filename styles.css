@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap');
+:root{color-scheme:dark;--gold:#f5ce80;--ink:#08021c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:#f9e9ce;background:radial-gradient(ellipse 38% 24% at 50% 47%,#a97af3 0%,#593ac1 19%,#29218b 43%,transparent 90%),radial-gradient(ellipse 64% 55% at 51% 49%,#34219b 0%,#14105d 53%,transparent 92%),radial-gradient(ellipse 60% 45% at 45% 37%,#401274 0%,transparent 80%),#060315;font-family:'DM Sans',Arial,sans-serif;overflow-x:hidden}body:before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.7;background-image:radial-gradient(1px 1px at 8% 18%,#fff 98%,transparent),radial-gradient(2px 2px at 26% 72%,#fff 98%,transparent),radial-gradient(2px 2px at 77% 20%,#fff 98%,transparent),radial-gradient(1px 1px at 90% 81%,#fff 98%,transparent),radial-gradient(2px 2px at 61% 65%,#fff 98%,transparent),radial-gradient(1px 1px at 44% 8%,#fff 98%,transparent);background-size:210px 190px,330px 300px,420px 380px,270px 260px,370px 360px,240px 220px}body:after{content:'';position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:conic-gradient(from 130deg at 50% 50%,transparent 0deg,#6532c13b 52deg,transparent 95deg,#9a54e62b 145deg,transparent 200deg,#3e61dc3d 250deg,transparent 310deg);filter:blur(40px)}a{color:inherit}header{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,5vw,70px);border-bottom:1px solid #e6c37d50;background:#08051b85;backdrop-filter:blur(8px)}header a{text-decoration:none}.brand{font-family:Cinzel,Georgia,serif;font-weight:600;letter-spacing:.09em;color:#ffe3a5}.toplink{font-size:.83rem;letter-spacing:.1em;color:#f8dca7}main{position:relative;max-width:1400px;margin:auto;text-align:center;padding:28px 18px 50px}.eyebrow{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:#f8dca7;margin:4px 0 6px}h1{font:500 clamp(2.2rem,5vw,4.3rem)/1.14 Cinzel,Georgia,serif;color:#ffdf9d;text-shadow:0 0 22px #ffc66b66;margin:0}.subtitle{margin:12px 0 0;font-size:clamp(.94rem,1.4vw,1.12rem);color:#f4e7ff}.universe{width:min(100%,1050px);height:clamp(560px,58vw,690px);position:relative;margin:0 auto}.orbit{position:absolute;inset:13% 19% 10%;border:1px solid #f5dba25c;border-radius:50%;box-shadow:0 0 30px #e5a9ff33;transform:rotate(-15deg)}.orbit.two{inset:25% 31% 22%;opacity:.35;transform:rotate(22deg)}.planet{position:absolute;display:block;width:clamp(132px,16vw,205px);aspect-ratio:1;text-decoration:none;border-radius:50%;outline-offset:7px;filter:drop-shadow(0 0 10px #c7a0ff8a);transition:transform .22s ease,filter .22s ease;z-index:1}.planet img{width:100%;height:100%;display:block;border-radius:50%;object-fit:contain}.planet:hover,.planet:focus-visible{transform:translateY(-7px) scale(1.07);filter:drop-shadow(0 0 24px #ffe5a4) drop-shadow(0 0 18px #ac6bff);z-index:3}.planet:focus-visible{outline:2px solid #fff}.planet span{position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 6px);font-size:.77rem;white-space:nowrap;color:#ffe8bb;text-shadow:0 2px 8px #000}.planet.center{width:clamp(166px,19vw,235px);top:38%;left:50%;translate:-50% -10%;z-index:2}.planet.publication{top:9%;left:17%}.planet.studio{top:9%;right:17%}.planet.trails{top:48%;left:9%}.planet.tempo{top:48%;right:9%}.planet.memories{bottom:0;left:50%;translate:-50% 0}.planet.center:hover,.planet.memories:hover{transform:translateY(-7px) scale(1.07)}footer{text-align:center;padding:24px 15px;font-size:.8rem;color:#dfd0eb;border-top:1px solid #f0c67530;background:#07031770}.inner{max-width:850px;margin:55px auto 80px;padding:24px;text-align:center}.inner img{width:min(300px,80vw);border-radius:50%;filter:drop-shadow(0 0 20px #aa7aff80)}.inner h1{margin:20px 0}.inner p{line-height:1.75;color:#e7d9f6}.return{display:inline-block;margin-top:18px;border:1px solid #e5bf78;padding:12px 20px;border-radius:30px;text-decoration:none;color:#ffe0a5}.return:hover{background:#e5bf7822}@media(max-width:700px){header{padding:15px 18px}.toplink{font-size:.7rem}main{padding-top:28px}.universe{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px;padding:35px 0 15px}.orbit{display:none}.planet,.planet.center,.planet.publication,.planet.studio,.planet.trails,.planet.tempo,.planet.memories{position:relative;inset:auto;top:auto;bottom:auto;left:auto;right:auto;translate:none;width:min(100%,180px);margin:auto}.planet.center{grid-column:1/-1;grid-row:1;width:min(55vw,205px)}.planet.memories{grid-column:1/-1}.planet span{position:static;display:block;transform:none;white-space:normal;margin-top:6px;font-size:.8rem}.planet:hover,.planet:focus-visible,.planet.center:hover,.planet.memories:hover{transform:scale(1.04)}.subtitle{margin-bottom:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Original purple spiral galaxy artwork, shared by the homepage and all landing pages. */
+body{background:#08021c url("assets/galaxy-background.png") center center / cover fixed no-repeat;}
+body::after{display:none;}
+@media(max-width:700px){body{background-position:center center;background-attachment:scroll;background-size:cover;}}
+
+/* Even five-point ring: every outer logo is the same distance from S.M. Crews. */
+.universe{width:min(100%,1050px);height:650px;}
+.planet span{display:none!important;}
+.planet{width:185px;top:50%;left:50%;right:auto;bottom:auto;translate:-50% -50%;}
+.planet.center{width:225px;top:50%;left:50%;translate:-50% -50%;}
+.planet.publication{top:12%;left:50%;}
+.planet.studio{top:38.26%;left:86.14%;}
+.planet.tempo{top:80.74%;left:72.33%;}
+.planet.memories{top:80.74%;left:27.67%;translate:-50% -50%;}
+.planet.trails{top:38.26%;left:13.86%;}
+.orbit{inset:12% 13.86%;border-radius:50%;opacity:.22;transform:none;}
+.orbit.two{display:none;}
+@media(max-width:700px){
+ .universe{width:min(100%,580px);height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px;padding:26px 0 20px;}
+ .planet,.planet.center,.planet.publication,.planet.studio,.planet.trails,.planet.tempo,.planet.memories{position:relative;inset:auto;top:auto;left:auto;right:auto;bottom:auto;translate:none;width:min(100%,185px);margin:auto;}
+ .planet.center{grid-column:1/-1;grid-row:1;width:min(55vw,205px);}
+ .planet.publication{grid-column:1;grid-row:2;}
+ .planet.studio{grid-column:2;grid-row:2;}
+ .planet.trails{grid-column:1;grid-row:3;}
+ .planet.tempo{grid-column:2;grid-row:3;}
+ .planet.memories{grid-column:1/-1;grid-row:4;}
+}
+
+/* Final homepage layout: five outer logos at equal center-to-center distance. */
+@media(min-width:701px){
+ .universe{height:660px;width:min(100%,1050px);--ring:250px;}
+ .planet{width:185px;top:50%;left:50%;right:auto;bottom:auto;translate:-50% -50%;}
+ .planet.center{width:225px;top:50%;left:50%;}
+ .planet.publication{top:calc(50% - var(--ring));left:50%;}
+ .planet.studio{top:calc(50% - var(--ring) * .309017);left:calc(50% + var(--ring) * .951057);}
+ .planet.tempo{top:calc(50% + var(--ring) * .809017);left:calc(50% + var(--ring) * .587785);}
+ .planet.memories{top:calc(50% + var(--ring) * .809017);left:calc(50% - var(--ring) * .587785);}
+ .planet.trails{top:calc(50% - var(--ring) * .309017);left:calc(50% - var(--ring) * .951057);}
+ .orbit{inset:auto;width:calc(var(--ring)*2);height:calc(var(--ring)*2);top:50%;left:50%;translate:-50% -50%;transform:none;}
+}
+/* Landing pages use the approved original wide-format logo art, not circles. */
+.inner{max-width:1000px;}
+.inner img{display:block;width:min(760px,94%);height:auto;max-width:100%;margin:0 auto;border-radius:0;filter:drop-shadow(0 0 18px #a36aff55);}
+@media(max-width:700px){.inner img{width:100%;}}
+
+/* Readability and spacing revision — 23 November 2026 */
+:root{--gold:#ffd36c}
+body{color:#ffe3a0}
+.brand,.toplink,.eyebrow,h1,.subtitle,.inner h1,.inner p,.return{color:var(--gold)}
+h1,.eyebrow,.subtitle,.inner p,.brand,.toplink{text-shadow:0 2px 5px #09031c,0 0 14px #09031c,0 0 24px #09031c}
+main:not(.inner){padding-top:36px}
+main:not(.inner)>.eyebrow,main:not(.inner)>h1,main:not(.inner)>.subtitle{position:relative;z-index:5}
+main:not(.inner)>.subtitle{margin-bottom:30px}
+@media(min-width:701px){
+ .universe{height:650px;--ring:218px;margin-top:28px}
+ .planet{width:160px}
+ .planet.center{width:190px}
+ .orbit{width:calc(var(--ring)*2);height:calc(var(--ring)*2)}
+}
+.inner{max-width:900px;margin:0 auto 45px;padding:26px 24px 34px}
+.inner img{width:min(440px,74vw);height:auto;max-height:255px;object-fit:contain;margin:0 auto 14px;filter:drop-shadow(0 0 10px #0b0525)}
+.inner h1{font-size:clamp(1.7rem,3.7vw,2.8rem);margin:12px 0 8px}
+.inner p{max-width:640px;margin:8px auto 12px;font-size:1rem;line-height:1.6}
+.inner .return{margin-top:12px;background:#09051cb8;font-weight:600}
+@media(max-width:700px){
+ main:not(.inner)>.subtitle{margin-bottom:12px}
+ .universe{margin-top:0}
+ .inner{padding:24px 16px}
+ .inner img{width:min(410px,90vw);max-height:230px}
+}
+
+/* Saturated gold lettering throughout, with dark contrast over bright galaxy. */
+:root{--gold:#ffc532;}
+body,.brand,.toplink,.eyebrow,h1,.subtitle,.inner h1,.inner p,.return,footer{color:var(--gold)!important;}
+.brand,.toplink,.eyebrow,h1,.subtitle,.inner h1,.inner p,.return,footer{
+ text-shadow:0 2px 3px #09031c,0 0 7px #09031c,0 0 16px #09031c!important;
+}
+.inner p,.subtitle{font-weight:600;}
+
+/* Children’s Library entry within Publication */
+.library-link{display:inline-block;padding:10px 18px;border:1px solid var(--gold);border-radius:28px;background:#09051cbd;color:var(--gold);font-weight:700;text-decoration:none;text-shadow:0 2px 5px #09031c}
+.library-link:hover,.library-link:focus-visible{background:#2c145f}
